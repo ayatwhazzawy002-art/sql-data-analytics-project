@@ -18,4 +18,3 @@ AND job_work_from_home = TRUE
 GROUP BY skills
 ORDER BY DEMAND_COUNT DESC
 LIMIT 10;
-
