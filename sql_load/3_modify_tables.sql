@@ -9,7 +9,7 @@ DELIMITER ','
 CSV HEADER;
 
 \copy job_postings_fact
-FROM 'C:\Users\ZBOOK\Downloads\all_folders (1)\csv_files\job_postings_fact.csv'
+FROM 'C:\Users\ZBOOK\OneDrive\Desktop\SQL_COURSE\job_postings_fact.csv'
 DELIMITER ','
 CSV HEADER;
 
