@@ -88,7 +88,7 @@ Here's the breakdown of the most demanded skills for the top 10 highest paying d
 - **Python** follows closely with a bold count of 7.
 - **Tableau** is also highly sought after, with a bold count of 6.
 Other skills like **R**, **Snowflake**, **Pandas**, and **Excel** show varying degrees of demand.
-![Top Paying Skills](assets\Top_Paying_skills.jpeg)
+![Top Paying Skills](assets/Top_Paying_skills.jpeg)
 
 ### 3. In-Demand Skills for Data Analysts
 
